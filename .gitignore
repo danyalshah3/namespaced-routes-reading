@@ -34,3 +34,4 @@ tmp/
 # Learn-specific .results.json
 .results.json
 Gemfile.lock
+config.bat
